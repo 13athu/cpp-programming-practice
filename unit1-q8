@@ -1,0 +1,26 @@
+#include <iostream>
+using namespace std;
+
+class Number{
+    public:
+    int a,b;
+
+    void display(){
+        cout<<"enter number 1: ";
+        cin>>a;
+        cout<<"Enter number 2: ";
+        cin>>b;
+
+        if(a>b){
+            cout<<a<<" is greater."<<endl;
+        }else{
+            cout<<b<<" is greater."<<endl;
+        }
+    }
+};
+
+int main(){
+    Number n1;
+    n1.display();
+    return 0;
+}
